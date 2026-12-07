@@ -50,7 +50,7 @@ dependencies {
     // Spring Cloud dependencies (version managed by Spring Cloud BOM)
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
 
-    runtimeOnly 'org.jetbrains.kotlin:kotlin-reflect:2.4.21'
+    runtimeOnly 'org.jetbrains.kotlin:kotlin-reflect:2.5.0'
     runtimeOnly 'org.springframework.boot:spring-boot-devtools'
 
     // Test dependencies (versions managed by Spring Boot BOM where applicable)
